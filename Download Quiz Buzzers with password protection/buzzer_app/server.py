@@ -96,6 +96,7 @@ def join():
         if not r:
             return jsonify(error='Room not found. Check the code.'),404
         token=secrets.token_urlsafe(24)
+        player_id = secrets.token_urlsafe(10)
         r['players'][token] = {
     'id': player_id,
     'name': name,
